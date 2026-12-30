@@ -1,0 +1,159 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cute Photobooth 🎀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cute Photobooth 🎀</h1>
+  <div class="urvi-top">Made by Urvi Budhiraja</div>
+
+  <div class="controls">
+    <label>📐 Strip Layout:
+      <select id="layout">
+        <option value="3">3 Photos</option>
+        <option value="4">4 Photos</option>
+      </select>
+    </label>
+
+    <label>🎨 Filter:
+      <select id="filter">
+        <option value="none">None</option>
+        <option value="grayscale(100%)">Grayscale🩶</option>
+        <option value="sepia(100%)">Sepia </option>
+        <option value="contrast(150%) brightness(120%)">Bright ☀️🌻</option>
+        <option value="blur(2px)">Soft Blur</option>
+        <option value="saturate(3)">Saturated</option>
+        <option value="brightness(120%) saturate(130%)">🌞 Bright + Warm</option>
+        <option value="saturate(180%) hue-rotate(20deg)">🌸 Soft Pastel</option>
+        <option value="contrast(140%) brightness(120%)">🎞 Retro Pop</option>
+        <option value="grayscale(20%) brightness(130%) sepia(20%)">📸 Vintage Cream</option>
+        <option value="brightness(1.3) contrast(1.1) saturate(1.1)">✨ Pretty Glow</option>
+        <option value="hue-rotate(320deg) brightness(1.2) contrast(1.05)">🌸 Soft Pink</option>
+        <option value="blur(1px) brightness(1.1) saturate(1.2)">💫 Smooth Blur</option>
+        <option value="contrast(1.15) brightness(1.1) saturate(1.3)">📸 Insta Vibe</option>
+        <option value="hue-rotate(15deg) contrast(1.05) brightness(1.2)">🍑 Peachy Clean</option>
+        <option value="brightness(1.35) contrast(1.15) saturate(1.2)">✨ Beauty Boost</option>
+        <option value="grayscale(10%) sepia(10%) contrast(1.2) brightness(1.15)">🌟 Model Matte</option>
+        <option value="contrast(1.3) saturate(1.4)">💋 Glossy Pop</option>
+        <option value="sepia(20%) hue-rotate(10deg) brightness(1.2)">🍯 Honey Warmth</option>
+        <option value="invert(10%) brightness(1.3) saturate(1.2)">🧚 Fairy Skin</option>
+      </select>
+    </label>
+
+    <label>🖼️ Frame Style:
+      <select id="frameStyle">
+        <option value="pink-dash">🎀 Pink Dashed</option>
+        <option value="plain">🎨 Plain White</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="camera-wrapper">
+    <video id="video" autoplay playsinline></video>
+    <div id="countdownOverlay"></div>
+    <div id="flashEffect"></div>
+  </div>
+
+  <button id="startStrip">📸 Start Strip</button>
+
+  <div class="strip-frame pink-dash">
+    <canvas id="finalStrip"></canvas>
+  </div>
+
+  <a id="downloadLink" download="photo_strip.png">💾 Download Strip</a>
+  <footer class="urvi-footer">Made by Urvi Budhiraja</footer>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+<!-- 
+NEW SOMTHING -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cute Photobooth 🎀</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="urvi-top">Made by Urvi Budhiraja</div>
+
+  <h1>Cute Photobooth 🎀</h1>
+  <p class="subtitle">
+    Pick your layout, choose a cute filter, and make your own photobooth strip ✨
+  </p>
+
+  <div class="controls">
+    <label>
+      📐 Strip Layout:
+      <select id="layout">
+        <option value="3">3 Photos</option>
+        <option value="4">4 Photos</option>
+      </select>
+    </label>
+
+    <label>
+      🎨 Filter:
+      <select id="filter">
+        <option value="none">None</option>
+        <option value="grayscale(100%)">Grayscale 🩶</option>
+        <option value="sepia(100%)">Sepia 🤎</option>
+        <option value="contrast(150%) brightness(120%)">Bright ☀️🌻</option>
+        <option value="blur(2px)">Soft Blur</option>
+        <option value="saturate(3)">Saturated</option>
+        <option value="brightness(120%) saturate(130%)">🌞 Bright + Warm</option>
+        <option value="saturate(180%) hue-rotate(20deg)">🌸 Soft Pastel</option>
+        <option value="contrast(140%) brightness(120%)">🎞 Retro Pop</option>
+        <option value="grayscale(20%) brightness(130%) sepia(20%)">📸 Vintage Cream</option>
+        <option value="brightness(1.3) contrast(1.1) saturate(1.1)">✨ Pretty Glow</option>
+        <option value="hue-rotate(320deg) brightness(1.2) contrast(1.05)">🌸 Soft Pink</option>
+        <option value="blur(1px) brightness(1.1) saturate(1.2)">💫 Smooth Blur</option>
+        <option value="contrast(1.15) brightness(1.1) saturate(1.3)">📸 Insta Vibe</option>
+        <option value="hue-rotate(15deg) contrast(1.05) brightness(1.2)">🍑 Peachy Clean</option>
+        <option value="brightness(1.35) contrast(1.15) saturate(1.2)">✨ Beauty Boost</option>
+        <option value="grayscale(10%) sepia(10%) contrast(1.2) brightness(1.15)">🌟 Model Matte</option>
+        <option value="contrast(1.3) saturate(1.4)">💋 Glossy Pop</option>
+        <option value="sepia(20%) hue-rotate(10deg) brightness(1.2)">🍯 Honey Warmth</option>
+        <option value="invert(10%) brightness(1.3) saturate(1.2)">🧚 Fairy Skin</option>
+      </select>
+    </label>
+
+    <label>
+      🖼️ Frame Style:
+      <select id="frameStyle">
+        <option value="pink-dash">🎀 Pink Dashed</option>
+        <option value="plain">🤍 Plain White</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="instructions">
+    Allow camera access first, then click <strong>Start Strip</strong> when you're ready 💖
+  </p>
+
+  <div class="camera-wrapper">
+    <video id="video" autoplay playsinline muted></video>
+    <div id="countdownOverlay"></div>
+    <div id="flashEffect"></div>
+  </div>
+
+  <div class="button-row">
+    <button id="startStrip">📸 Start Strip</button>
+    <a id="downloadLink" download="photo_strip.png">💾 Download Strip</a>
+  </div>
+
+  <div class="strip-frame pink-dash">
+    <canvas id="finalStrip"></canvas>
+  </div>
+
+  <footer class="urvi-footer">Made by Urvi Budhiraja</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
